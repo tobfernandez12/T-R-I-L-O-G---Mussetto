@@ -1,0 +1,81 @@
+.titulo {
+  font-family: "Poppins", sans-serif;
+  font-size: 53px;
+  font-weight: 700;
+  text-align: center;
+  color: blue;
+  -webkit-text-stroke: 2px white;
+  -webkit-background-clip: text;
+  text-transform: uppercase;
+  margin-top: 30px;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.register{
+    text-align: center;
+}
+
+.login{
+    text-align: center;
+}
+body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+      background-color: pink;
+    }
+
+.container {
+      text-align: center;
+      border: 1px solid #ccc;
+      padding: 20px;
+      border-radius: 10px;
+      width: 300px;
+    }
+
+input {
+      width: 90%;
+      padding: 8px;
+      margin-top: 5px;
+      margin-bottom: 10px;
+    }
+
+button {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 10px;
+      cursor: pointer;
+    }
+
+#clima {
+    font-size: 32px;
+    margin-top: 20px;
+    padding: 20px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+}
+
+#clima-box {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    background: rgba(255, 255, 255, 0.15);
+    border: 2px solid gray;
+    padding: 18px;
+    border-radius: 12px;
+    backdrop-filter: blur(6px);
+    width: 200px;
+    color: rgb(150, 150, 150);
+}
+
+#clima-text {
+    font-size: 20px;
+    font-weight: bold;
+}

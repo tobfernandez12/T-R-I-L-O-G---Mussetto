@@ -1,0 +1,27 @@
+.cuerpo{
+    background-image: url(RUSSIANv2.jpeg)
+}
+
+
+.TITULOHOME {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    font-size: 60px;
+    color: rgb(7, 165, 126);
+    -webkit-text-stroke: 1.5px black;
+    position: relative;   /* IMPORTANTE: ahora está en el flujo */
+    z-index: 10;          /* Se verá POR ENCIMA del fondo */
+}
+
+/* Animación solo en el texto interno */
+.TITULOHOME span {
+    display: inline-block;
+    animation: mover 3s infinite ease-in-out;
+}
+
+@keyframes mover {
+    0%   { transform: translateX(0); }
+    50%  { transform: translateX(50px); }
+    100% { transform: translateX(0); }
+}
